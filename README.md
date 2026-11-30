@@ -15,6 +15,13 @@ Both versions run locally using Docker Compose and use separate MySQL databases.
 
 **This application is intended for local educational testing only. Do not deploy the vulnerable version publicly.**
 
+## GitHub Repository
+
+The complete source code, documentation, commit history,
+and team contributions are available at:
+
+https://github.com/smiyii/Obscura
+
 ## 2. Technology Stack
 
 - PHP 8.3 and Apache
