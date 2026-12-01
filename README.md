@@ -73,11 +73,15 @@ Open: http://localhost:8082
 
 The two applications have separate Docker Compose projects and databases.
 
-### Create Test Accounts
+### Test Accounts
 
-Register a test account separately in each environment using the registration page.
+Demo accounts and sample notes are automatically created in both environments when a new database is initialized.
 
-Accounts are not shared between the two environments. New accounts receive the `user` role by default.
+Use the credentials provided in the Demo Database Seeding section to log in. No manual registration is required for a fresh installation.
+
+Additional test accounts can optionally be created using the registration page.
+
+The two environments maintain independent databases. Newly registered accounts receive the `user` role by default.
 
 ### Stop the Applications
 
@@ -227,7 +231,9 @@ Obscura/
 │   ├── 04-path-traversal/
 │   └── 05-ssrf/
 ├── report/
-│   └── screenshots/
+│   ├── screenshots/
+│   └── Obscura-Security-Report.pdf
+├── seed.sql
 ├── .gitignore
 └── README.md
 ```
